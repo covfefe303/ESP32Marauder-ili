@@ -296,7 +296,7 @@ void Display::RunSetup() {
   
   tft.init();
 
-  tft.setRotation(SCREEN_ORIENTATION);
+  tft.setRotation((SCREEN_ORIENTATION +2) % 4);
 
   tft.setCursor(0, 0);
 
